@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="app_name">Somajava</string>
+    <string name="Soma"> Soma </string>
+    <string name="result">Resultado </string>
+    <string name="Numero"> Insira um numero </string>
+    <string name="erro" > Erro </string>
+    <string name="btncalc" > calculo </string>
+</resources>
